@@ -62,7 +62,7 @@
 ## 致谢与许可
 
 - 原作、代码、文档与调校：**FalcoNefasto** — https://github.com/FalcoNefasto/aot3-vram-pool-fix
-- 1.04 适配与简体中文：`[你的昵称]`（英文界面版使用 FalcoNefasto 的原版英文工具，未改动）
+- 1.04 适配与简体中文：`[Rinko17892553054]`（英文界面版使用 FalcoNefasto 的原版英文工具，未改动）
 - MIT License — 见 [LICENSE](LICENSE)。保留了原作者版权声明与许可全文。
 
 **这不是官方版本，未获得原作者 FalcoNefasto 的授权、审核或认可。**
