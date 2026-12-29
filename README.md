@@ -65,7 +65,7 @@ Each archive contains `XINPUT1_4.dll`, `AOT3VRAMFix.exe`, `LICENSE.txt`, and `RE
 
 Original mod, code, documentation and tuning: **FalcoNefasto** — https://github.com/FalcoNefasto/aot3-vram-pool-fix
 
-1.04 compatibility update and Simplified Chinese localization: `[Your name]` (the English edition uses FalcoNefasto's original English GUI unchanged)
+1.04 compatibility update and Simplified Chinese localization: `[Rinko17892553054]` (the English edition uses FalcoNefasto's original English GUI unchanged)
 
 MIT License — see [LICENSE](LICENSE). Full original copyright notice and permission text are included. This is an unofficial community update; permission from the original author has not been received.
 
